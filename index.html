@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Pet - Mini Games</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="game">
+    <p id="score">Score: 0</p>
+    <div id="ball" onclick="catchBall()"></div>
+  </div>
+  
+  <div id="pet-container">
+    <h2 id="status">Your pet is happy!</h2>
+    <img id="pet" src="cat.webp" width="200px" alt="ginger/ghost/ice" onclick="secretClick()">
+    <div id="highscores">
+      <h3>🏆 Your Achievements</h3>
+        <p>Simon High Score: <span id="simon-score"></span></p>
+        <p>Catch the Cat High Score: <span id="catch-score"></span></p>
+        <p>Tic Tac Toe Wins: <span id="ttt-wins"></span></p>
+    </div>
+
+    <div id="stats">
+      <p>Hunger 🍗</p>
+      <div class="stat-bar"><div id="hunger-bar"></div></div>
+
+      <p>Energy ⚡</p>
+      <div class="stat-bar"><div id="energy-bar"></div></div>
+
+      <p>Happiness ❤️</p>
+      <div class="stat-bar"><div id="happiness-bar"></div></div>
+
+      <p>Cleanliness 🧼</p>
+      <div class="stat-bar"><div id="clean-bar"></div></div>
+</div>
+    
+    <div>
+        <button onclick="changeCatAction('feed')">Feed 🍗</button>
+        <button onclick="changeCatAction('play')">Play 🎾</button>
+        <button onclick="changeCatAction('clean')">Clean 🛁</button>
+        <button onclick="changeCatAction('sleep')">Sleep 😴</button>
+    </div>
+  </div>
+
+  <div id="mini-games">
+    <h2>Mini Games</h2>
+    <button onclick="window.location.href='simon.html'">Play Simon Game</button>
+    <button onclick="window.location.href='catch-the-cat.html'">Catch the Cat</button>
+    <button onclick="window.location.href='tic-tac-toe.html'">Tic-Tac-Toe</button>
+  </div>
+
+  <script src="petSystem.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
